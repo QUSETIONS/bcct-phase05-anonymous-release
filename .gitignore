@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.cache/
+models/
+checkpoints/
+results/day0_raw*/
+results/day0_atomized_full/
+results/**/*.pt
+results/**/*.pth
+results/**/*.ckpt
+*.log
+*.zip
+

@@ -1,0 +1,9 @@
+numpy
+torch
+tqdm
+pillow
+scikit-learn
+scipy
+transformers
+huggingface_hub
+
